@@ -1,0 +1,6 @@
+google-generativeai
+schedule
+requests
+python-dotenv
+beautifulsoup4
+ddgs

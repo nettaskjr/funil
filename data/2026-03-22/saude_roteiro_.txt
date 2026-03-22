@@ -1,0 +1,39 @@
+=== INFOS GERAIS ===
+Nicho: SAUDE
+Produto: Produto Incrível da Amazon
+Preço Sugerido: 
+Link de Afiliado Amazon (Copiar e colar): https://amzn.to/4rGyK9q
+
+=== ROTEIRO PARA VÍDEO (95 palavras) ===
+**(Início do vídeo - Pessoa com uma expressão cansada, depois sorrindo)**
+
+Cansado de ter dias que parecem uma maratona? Eu te entendo! Mas o 'Produto Incrível da Amazon' tá aqui pra salvar seu rolê!
+
+**Primeiro:** Ele acaba com aquela moleza no meio do dia. Energia extra na hora!
+**Segundo:** Simplifica sua rotina de bem-estar. Menos stress, mais resultados, sem complicação.
+**E terceiro:** Você sente a diferença no corpo e na mente. Mais foco, mais leveza, mais você!
+
+Curtiu? Corre pro link na bio e confere o 'Produto Incrível da Amazon'!
+
+**#SaudeDiaria #BemEstarFacil #VidaLeve #DicaAmazon #RotinaSaudavel**
+
+=== SUGESTÃO DE THUMBNAIL IA ===
+Aqui está o prompt perfeito, focado na descrição da imagem em 1-2 frases, seguido por sugestões de termos técnicos para a IA:
+
+---
+
+**PROMPT (Descrição da Imagem - 1-2 frases curtas):**
+
+"A hyper-realistic, eye-level close-up of a radiant, diverse person (30s-40s) with glowing skin and vibrant eyes, confidently holding a sleek, modern 'Amazing Amazon Product' with a subtle smile. They are set against a soft-focused, bright health-and-wellness studio background, illuminated by natural, professional studio lighting."
+
+---
+
+**Termos adicionais para otimização da IA (a serem incluídos no prompt completo):**
+
+`8k, ultra detailed, photorealistic, cinematic, shallow depth of field, bokeh, award-winning photography, --ar 16:9 --v 5.2`
+
+---
+
+**PROMPT COMPLETO SUGERIDO (para copiar e colar):**
+
+`A hyper-realistic, eye-level close-up of a radiant, diverse person (30s-40s) with glowing skin and vibrant eyes, confidently holding a sleek, modern 'Amazing Amazon Product' with a subtle smile. They are set against a soft-focused, bright health-and-wellness studio background, illuminated by natural, professional studio lighting. 8k, ultra detailed, photorealistic, cinematic, shallow depth of field, bokeh, award-winning photography --ar 16:9 --v 5.2`

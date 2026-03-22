@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  tiktok-agent:
+    build: .
+    container_name: tiktok-agent-worker
+    user: "${UID:-1000}:${GID:-1000}"
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Montar a pasta de scripts se quiser testar desenvolvimento em tempo real (Opcional)
+      - ./app:/app_root/app
+      # Mapeia a saída das artes e roteiros direto para sua máquina host
+      - ./data:/app_root/data
+    environment:
+      # Força o fuso horário para o Docker, garantindo que "07h00" da execução do schedule
+      # seja o mesmo que no Brasil (assumindo pt-BR)
+      - TZ=America/Sao_Paulo
